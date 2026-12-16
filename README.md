@@ -10,7 +10,7 @@
 
 </div>
 
-[![Abertura com o título Transformando vidas com ciência e afeto no desktop](assets/inicio-desktop.jpg)](assets/inicio-desktop.jpg)
+[![Abertura com o título Transformando vidas com ciência e afeto no desktop](assets/inicio-desktop-v2.jpg)](assets/inicio-desktop-v2.jpg)
 
 ## O primeiro contato com a clínica
 
@@ -19,22 +19,22 @@ Organizei o site para atender duas perguntas de quem procura a clínica pela pri
 ## A experiência no celular
 
 <p align="center">
-<a href="assets/inicio-mobile.jpg"><img src="assets/inicio-mobile.jpg" width="31%" alt="Abertura com o título Transformando vidas com ciência e afeto no celular"></a>&nbsp;
-<a href="assets/servicos-mobile.jpg"><img src="assets/servicos-mobile.jpg" width="31%" alt="Cartões de especialidades e painel de destaque no celular"></a>&nbsp;
-<a href="assets/online-mobile.jpg"><img src="assets/online-mobile.jpg" width="31%" alt="Seção de atendimento online com ilustração de uma videochamada no celular"></a>
+<a href="assets/inicio-mobile-v2.jpg"><img src="assets/inicio-mobile-v2.jpg" width="31%" alt="Abertura com o título Transformando vidas com ciência e afeto no celular"></a>&nbsp;
+<a href="assets/servicos-mobile-v2.jpg"><img src="assets/servicos-mobile-v2.jpg" width="31%" alt="Cartões de especialidades e painel de destaque no celular"></a>&nbsp;
+<a href="assets/online-mobile-v2.jpg"><img src="assets/online-mobile-v2.jpg" width="31%" alt="Seção de atendimento online com ilustração de uma videochamada no celular"></a>
 </p>
 
 Na tela menor, os serviços aparecem em uma coluna. O cabeçalho compacto mantém a marca visível e o botão flutuante permite iniciar uma conversa pelo WhatsApp sem voltar ao início.
 
 ## Encontrar uma especialidade
 
-[![Cartões de especialidades e painel de destaque no desktop](assets/servicos-desktop.jpg)](assets/servicos-desktop.jpg)
+[![Cartões de especialidades e painel de destaque no desktop](assets/servicos-desktop-v2.jpg)](assets/servicos-desktop-v2.jpg)
 
 O painel de destaque apresenta um serviço de cada vez. Ao lado, os cartões ajudam a comparar áreas como psicologia, nutrição e fonoaudiologia. O visitante pode começar pela necessidade que já reconhece e explorar as demais opções.
 
 ## Como funciona a consulta online
 
-[![Seção de atendimento online com ilustração de uma videochamada no desktop](assets/online-desktop.jpg)](assets/online-desktop.jpg)
+[![Seção de atendimento online com ilustração de uma videochamada no desktop](assets/online-desktop-v2.jpg)](assets/online-desktop-v2.jpg)
 
 A seção reúne informações sobre flexibilidade, sigilo e a plataforma da consulta. A composição em forma de videochamada antecipa o formato do encontro e aproxima a explicação do botão de agendamento.
 
@@ -52,6 +52,6 @@ A seção reúne informações sobre flexibilidade, sigilo e a plataforma da con
 
 [Explorar o site ↗](https://olucasz.github.io/LandingAfetivamente/)
 
-<sub>Capturas da versão local em desktop e celular simulado. Selecione uma imagem para ampliá-la.</sub>
+<sub>Capturas do site publicado em desktop e celular simulado. Selecione uma imagem para ampliá-la.</sub>
 
 </div>
